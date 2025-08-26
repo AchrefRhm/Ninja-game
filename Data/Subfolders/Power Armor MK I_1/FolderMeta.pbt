@@ -1,0 +1,63 @@
+MetaVersion: 1
+MarketplaceDetails {
+  Id: "ff44d65800c04e6da8ff658af389a282"
+  OwnerAccountId: "969400f2073c4d9592c258b264cd9a72"
+  OwnerName: "Antropy"
+  Version: "1.4.0"
+}
+AssetIdsOriginalToNew {
+  key: 756418935710762795
+  value: 3285528962057025877
+}
+AssetIdsOriginalToNew {
+  key: 1653836607400961474
+  value: 632571442138281761
+}
+AssetIdsOriginalToNew {
+  key: 3589333058016471999
+  value: 5633933794415619659
+}
+AssetIdsOriginalToNew {
+  key: 5977145710920373267
+  value: 10184420948875059267
+}
+AssetIdsOriginalToNew {
+  key: 7890714988370591995
+  value: 13007045168284517728
+}
+AssetIdsOriginalToNew {
+  key: 8026359443068922698
+  value: 7769420645536429237
+}
+AssetIdsOriginalToNew {
+  key: 11391165146332164000
+  value: 3252661944390699364
+}
+AssetIdsOriginalToNew {
+  key: 11544076029380565377
+  value: 1287670294973871830
+}
+AssetIdsOriginalToNew {
+  key: 13218620032898090629
+  value: 17269577372881080631
+}
+AssetIdsOriginalToNew {
+  key: 13492328669774598326
+  value: 15136287420729254865
+}
+AssetIdsOriginalToNew {
+  key: 13824629022211509582
+  value: 17376768176005623262
+}
+AssetIdsOriginalToNew {
+  key: 16734868139118224662
+  value: 5073134168851964434
+}
+AssetIdsOriginalToNew {
+  key: 17214145347312935783
+  value: 11762142778562041116
+}
+AssetIdsOriginalToNew {
+  key: 17814331612761401404
+  value: 500084191688559237
+}
